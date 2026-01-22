@@ -81,7 +81,7 @@ class FeedbackFormState extends State<FeedbackForm> {
       SizedBox(height: 8),
       if (isSent)
       Text(
-        'Отправлено!',
+        'Отправлено! Спасибо $name',
         style: TextStyle(color: const Color.fromARGB(255, 108, 156, 53)),
       ),
     ],
